@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.hormel.co.kr/sitemap.xml
+
+#DaumWebMasterTool:7b5cc4b7946d58a6b56ca32694117933c42597fda3cfe4b4fa967b46b7a77a78:XWSu46agU1ZL7AzpmFyrow==
